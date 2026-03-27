@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+
+# Runtime outputs
+input_screenshots/
+
+# Local environment
+.venv/
+venv/
